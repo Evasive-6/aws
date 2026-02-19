@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+package-lock.json
+npm-debug.log
+yarn.lock
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+*.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+out/
+.next/
+
+# Logs
+logs/
+*.log
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Deployment
+.deploy
+deploy_history.txt
+*.pem
+*.key
+*.crt
+
+# OS
+.DS_Store
+.gitkeep
+
+# Testing
+coverage/
+.nyc_output
+
+# Database
+*.db
+*.sqlite
+postgres_data/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+.cache
